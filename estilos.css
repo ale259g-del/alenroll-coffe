@@ -1,0 +1,26 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.scrollspy-example {
+    position: relative;
+    height: 350px;
+    overflow-y: scroll;
+}
+
+.card-img-top {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0.375rem 0.375rem 0 0;
+}
